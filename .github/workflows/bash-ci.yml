@@ -1,4 +1,9 @@
-
+name: bash Script CI
+on:
+  push:
+      branches: [ "main" ]
+      paths:
+        - 'hello.sh'
 
 jobs:
   ci-bash:
